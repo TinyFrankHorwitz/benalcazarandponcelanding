@@ -1,25 +1,10 @@
-# lawyer-landing
+# LANDING SCAFFOLD
 
-Landing page de un despacho de abogados (**Vidal & Asociados**), construida con el
-mismo enfoque de arquitectura que el proyecto raíz `duque-matriz`, pero como
-**proyecto completamente aislado**.
-
-## Aislamiento de alcance (scope)
-
-- Todo el proyecto vive dentro de `lawyer-landing/`: su propio `package.json`,
-  `angular.json`, `tsconfig*`, `src/` y `dist/`. **No modifica ni depende del
-  código de la app raíz** (salvo `node_modules` no compartido: tiene el suyo).
-- Único punto de contacto con el exterior: la paleta de colores se importa
-  desde `../../newassets/palette.scss` (archivo creado por el usuario como
-  fuente única de color) y los servicios desde `newassets/servicios_legales.md`.
-- `newassets/palette.scss` solo requirió una corrección mínima: las
-  propiedades CSS personalizadas estaban a nivel raíz (inválido en Sass) y se
-  envolvieron en `:root { }`.
+Landing page de un despacho de abogados.
 
 ## Cómo ejecutar
 
 ```bash
-cd lawyer-landing
 npm install
 npm start          # dev server
 npm run build      # build producción (SSR + prerender)
@@ -36,7 +21,7 @@ npm run serve:ssr:lawyer-landing   # probar el servidor SSR
 - **Sin capa de servicios ni HttpClient**: los datos son archivos TypeScript
   estáticos y tipados (`legal-services.data.ts`, `shared/data/firm.data.ts`).
 - **Comunicación por `@Input` / `@Output`** y estados con campos de clase
-  simples (mismo estilo que el proyecto raíz).
+  simples.
 - **Rutas planas y eager** en `app.routes.ts` con redirect `**`.
 - **Reutilizables compartidos** en `shared/components/`: `header`, `footer`,
   `floating-contact`, `section-heading`, `page-hero`, `cta-band`, más
