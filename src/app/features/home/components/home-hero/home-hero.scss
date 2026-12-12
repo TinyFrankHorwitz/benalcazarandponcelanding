@@ -12,7 +12,7 @@
       rgba(30, 50, 56, 0.5) 70%,
       rgba(30, 50, 56, 0.15) 100%
     ),
-    url('/img/hero-office.jpg');
+    url('./img/hero-office.jpg');
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--color-line);
