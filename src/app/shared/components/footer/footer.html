@@ -1,0 +1,48 @@
+<footer class="main-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <span class="monogram">V<span class="amp">&amp;</span>A</span>
+      <p class="footer-blurb">
+        Estudio jurídico comprometido con la defensa estratégica de personas y
+        empresas. {{ firm.since }}–{{ year }}.
+      </p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Servicios</h4>
+      <ul>
+        <li *ngFor="let service of featuredServices">
+          <a [routerLink]="['/servicios', service.id]">{{ service.name }}</a>
+        </li>
+        <li><a routerLink="/servicios" class="footer-all">Ver los 12 servicios →</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Despacho</h4>
+      <ul>
+        <li><a routerLink="/">Inicio</a></li>
+        <li><a routerLink="/nosotros">Nosotros</a></li>
+        <li><a routerLink="/servicios">Áreas de práctica</a></li>
+        <li><a routerLink="/contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <address>
+        <span>{{ firm.address }}</span>
+        <a [href]="'tel:' + firm.phone.replace(/\s/g, '')">{{ firm.phone }}</a>
+        <a [href]="'mailto:' + firm.email">{{ firm.email }}</a>
+        <span class="footer-hours">{{ firm.hours }}</span>
+      </address>
+    </div>
+
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© {{ year }} {{ firm.name }}. Todos los derechos reservados.</span>
+    <span>Quito · Ecuador</span>
+  </div>
+</footer>

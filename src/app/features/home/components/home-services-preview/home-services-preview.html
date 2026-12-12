@@ -1,0 +1,19 @@
+<section class="services-preview">
+  <div class="container">
+
+    <div class="preview-head">
+      <app-section-heading eyebrow="Áreas de práctica"
+        title="Doce formas de defender lo que le importa"
+        subtitle="Una firma, doce especialidades. Elige el área y conoce cómo trabajamos.">
+      </app-section-heading>
+      <a class="head-link" routerLink="/servicios">Ver los 12 servicios →</a>
+    </div>
+
+    <div class="services-grid">
+      <app-service-card *ngFor="let service of services; let i = index" [service]="service"
+        [index]="i" (cardClick)="onCardClick(service)">
+      </app-service-card>
+    </div>
+
+  </div>
+</section>

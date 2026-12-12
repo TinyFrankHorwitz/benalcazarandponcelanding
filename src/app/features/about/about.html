@@ -1,0 +1,71 @@
+<app-page-hero eyebrow="Nosotros"
+  title="Un despacho construido sobre la confianza"
+  subtitle="Desde {{ firm.since }} acompañamos a personas y empresas con el mismo criterio: claridad, preparación y compromiso con el resultado.">
+</app-page-hero>
+
+<section class="history">
+  <div class="container history-grid">
+    <div class="history-copy">
+      <app-section-heading eyebrow="Nuestra historia"
+        title="Veintiocho años de ejercicio responsable">
+      </app-section-heading>
+      <p>
+        Vidal &amp; Asociados nació en {{ firm.since }} como un estudio boutique
+        dedicado al derecho penal. Con el tiempo, sumamos las áreas que nuestros
+        clientes necesitaban: corporativo, laboral, inmobiliario y más, hasta
+        llegar a las doce áreas de práctica de hoy.
+      </p>
+      <p>
+        Hemos crecido sin cambiar lo esencial: cada caso tiene un abogado
+        responsable, un plan escrito y una fecha de revisión. Nuestros clientes
+        no nos llaman para preguntar qué pasa — nos llaman cuando ya lo saben.
+      </p>
+    </div>
+
+    <div class="history-side">
+      <figure class="history-media">
+        <img src="/img/library.jpg" width="1600" height="1067"
+          alt="Vitrina de madera con la colección de informes legales del despacho">
+      </figure>
+
+      <blockquote class="history-quote">
+        <p>“No litigamos para facturar. Litigamos para resolver.”</p>
+        <footer>— Dra. Helena Vidal, directora</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="values">
+  <div class="container">
+    <app-section-heading align="center" eyebrow="Valores"
+      title="Los principios que sostienen cada caso">
+    </app-section-heading>
+
+    <div class="values-grid">
+      <div class="value" *ngFor="let value of values">
+        <h3>{{ value.title }}</h3>
+        <p>{{ value.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team">
+  <div class="container">
+    <app-section-heading eyebrow="Equipo"
+      title="Los socios detrás de su caso">
+    </app-section-heading>
+
+    <div class="team-grid">
+      <article class="attorney" *ngFor="let attorney of attorneys">
+        <span class="attorney-initials">{{ attorney.initials }}</span>
+        <h3>{{ attorney.name }}</h3>
+        <span class="attorney-role">{{ attorney.role }}</span>
+        <p>{{ attorney.bio }}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<app-cta-band></app-cta-band>

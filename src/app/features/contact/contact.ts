@@ -1,0 +1,42 @@
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+import { PageHero } from '../../shared/components/page-hero/page-hero';
+import { SectionHeading } from '../../shared/components/section-heading/section-heading';
+import { FIRM } from '../../shared/data/firm.data';
+import { LEGAL_SERVICES } from '../services/legal-services.data';
+
+@Component({
+  selector: 'app-contact',
+  standalone: true,
+  imports: [CommonModule, FormsModule, PageHero, SectionHeading],
+  templateUrl: './contact.html',
+  styleUrl: './contact.scss'
+})
+export class Contact {
+  firm = FIRM;
+  services = LEGAL_SERVICES;
+  sent = false;
+
+  model = {
+    name: '',
+    email: '',
+    phone: '',
+    service: '',
+    message: '',
+  };
+
+  get serviceLabel(): string {
+    const found = this.services.find(s => s.id === this.model.service);
+    return found ? found.name : 'nuestra firma';
+  }
+
+  onSubmit() {
+    this.sent = true;
+  }
+
+  resetForm() {
+    this.sent = false;
+    this.model = { name: '', email: '', phone: '', service: '', message: '' };
+  }
+}

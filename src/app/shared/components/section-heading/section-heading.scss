@@ -1,0 +1,43 @@
+.section-heading {
+  max-width: 640px;
+  margin-bottom: 2.75rem;
+}
+
+.section-heading.center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 0.9rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.26em;
+  color: var(--color-muted);
+}
+
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background-color: var(--silver);
+}
+
+.section-heading.center .eyebrow::before {
+  display: none;
+}
+
+.section-heading h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--color-muted);
+}

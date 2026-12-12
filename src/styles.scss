@@ -1,0 +1,131 @@
+/* ============================================================
+   Estilos globales — lawyer-landing (proyecto aislado)
+   La paleta se importa desde ../../newassets/palette.scss,
+   única fuente de color de este proyecto.
+   ============================================================ */
+@use '../../newassets/palette';
+
+:root {
+  /* Tipografías: serif para el tono solemne del despacho */
+  --font-serif: 'Palatino Linotype', Palatino, 'Iowan Old Style', Charter, Georgia, 'Times New Roman', serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+  /* Alias semánticos sobre la paleta */
+  --color-bg: var(--jet-black-2);
+  --color-surface: var(--jet-black);
+  --color-surface-alt: var(--dark-slate-grey);
+  --color-text: var(--silver);
+  --color-muted: var(--ebony);
+  --color-line: rgba(202, 204, 201, 0.16);
+  --color-line-strong: rgba(202, 204, 201, 0.35);
+
+  --container-width: 1140px;
+  --header-height: 76px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0 0 0.6em;
+  color: var(--color-text);
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  /* Sin esto, el atributo height del HTML distorsiona la imagen
+     cuando el CSS cambia su ancho (width: 100%) */
+  height: auto;
+  display: block;
+}
+
+::selection {
+  background: var(--silver);
+  color: var(--jet-black-2);
+}
+
+:focus-visible {
+  outline: 2px solid var(--silver);
+  outline-offset: 3px;
+}
+
+/* Utilidad de contenedor compartida por todas las secciones */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+/* Botones reutilizables de la landing */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.95rem 2rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease,
+    color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-primary {
+  background-color: var(--silver);
+  color: var(--jet-black-2);
+}
+
+.btn-primary:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-line-strong);
+}
+
+.btn-outline:hover {
+  border-color: var(--silver);
+  background-color: rgba(202, 204, 201, 0.08);
+  transform: translateY(-2px);
+}

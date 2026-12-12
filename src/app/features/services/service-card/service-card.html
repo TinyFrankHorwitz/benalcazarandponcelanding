@@ -1,0 +1,11 @@
+<article class="service-card" role="button" tabindex="0" (click)="cardClick.emit()"
+  (keyup.enter)="cardClick.emit()" [attr.aria-label]="'Ver servicio: ' + service.name">
+  <span class="card-top">
+    <lucide-icon class="card-icon" [name]="service.icon" [size]="26"
+      color="currentColor"></lucide-icon>
+    <span class="card-number">{{ number }}</span>
+  </span>
+  <h3>{{ service.name }}</h3>
+  <p>{{ service.shortDesc }}</p>
+  <span class="card-cta">Conocer más →</span>
+</article>

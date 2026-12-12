@@ -1,0 +1,17 @@
+<section class="home-testimonials">
+  <div class="container">
+    <app-section-heading align="center" eyebrow="Confianza"
+      title="Lo que dicen quienes nos eligieron">
+    </app-section-heading>
+
+    <div class="testimonials-grid">
+      <figure class="testimonial" *ngFor="let t of testimonials">
+        <blockquote>“{{ t.quote }}”</blockquote>
+        <figcaption>
+          <strong>{{ t.author }}</strong>
+          <span>{{ t.role }}</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

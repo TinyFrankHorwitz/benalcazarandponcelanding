@@ -1,0 +1,37 @@
+<section class="detail-hero" *ngIf="service as svc">
+  <div class="container">
+
+    <button type="button" class="back-link" (click)="goBack()">← Volver a servicios</button>
+
+    <lucide-icon class="detail-icon" [name]="svc.icon" [size]="34"
+      color="currentColor"></lucide-icon>
+    <span class="detail-eyebrow">Área de práctica</span>
+    <h1>{{ svc.name }}</h1>
+    <p class="detail-lead">{{ svc.longDesc }}</p>
+
+  </div>
+</section>
+
+<section class="detail-body" *ngIf="service as svc">
+  <div class="container detail-grid">
+
+    <div class="highlights">
+      <h2>En qué podemos ayudarle</h2>
+      <ul>
+        <li *ngFor="let highlight of svc.highlights">
+          <span class="bullet" [style.background-color]="accentColor"></span>
+          {{ highlight }}
+        </li>
+      </ul>
+    </div>
+
+    <aside class="approach">
+      <span class="approach-label">Nuestro enfoque</span>
+      <p>“{{ svc.approach }}”</p>
+      <a class="btn btn-primary" routerLink="/contacto">Consultar por este servicio</a>
+    </aside>
+
+  </div>
+</section>
+
+<app-cta-band *ngIf="service"></app-cta-band>

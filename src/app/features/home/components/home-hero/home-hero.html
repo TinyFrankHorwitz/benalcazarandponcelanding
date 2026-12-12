@@ -1,0 +1,34 @@
+<section class="home-hero">
+  <div class="container hero-grid">
+
+    <div class="hero-copy">
+      <span class="eyebrow">
+        Estudio jurídico · Quito · Desde {{ firm.since }}
+      </span>
+      <h1>
+        Asesoría legal con <em>experiencia</em>, estrategia y compromiso.
+      </h1>
+      <p class="lead">
+        Defendemos personas y empresas en 12 áreas del derecho. Cada caso se
+        planea antes de dar el primer paso, y cada cliente sabe en todo momento
+        dónde está el suyo.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" routerLink="/contacto">Solicitar consulta</a>
+        <a class="btn btn-outline" routerLink="/servicios">Ver áreas de práctica</a>
+      </div>
+    </div>
+
+    <aside class="hero-card">
+      <span class="hero-card-label">Por qué confían en nosotros</span>
+      <ul class="hero-stats">
+        <li *ngFor="let stat of stats">
+          <strong [appCountUp]="stat.value">{{ stat.value }}</strong>
+          <span>{{ stat.label }}</span>
+        </li>
+      </ul>
+      <a class="hero-card-link" routerLink="/nosotros">Conocer el despacho →</a>
+    </aside>
+
+  </div>
+</section>
