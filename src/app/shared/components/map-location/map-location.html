@@ -1,0 +1,37 @@
+<figure class="map-location">
+  <div class="map-frame" #canvas
+    role="region"
+    [attr.aria-label]="'Mapa de ubicación: ' + markerTitle">
+
+    <!-- Sin clave de Google → embed gratuito de OpenStreetMap -->
+    <iframe *ngIf="useFallback"
+      class="map-embed"
+      [src]="osmEmbedUrl"
+      title="Mapa de ubicación del despacho"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <!-- Error al cargar Google Maps -->
+    <div *ngIf="loadError" class="map-notice">
+      <p>No pudimos cargar el mapa.</p>
+      <a [href]="directionsUrl" target="_blank" rel="noopener">Abrir en Google Maps</a>
+    </div>
+
+    <!-- Google Maps se pinta sobre este contenido -->
+    <div *ngIf="!useFallback && !loadError" class="map-notice map-notice--loading">
+      Cargando mapa…
+    </div>
+  </div>
+
+  <figcaption class="map-caption">
+    <span class="map-caption__text">
+      <span class="map-caption__label">Ubicación</span>
+      <strong>{{ markerTitle }}</strong>
+      <span class="map-caption__address">{{ address }}</span>
+    </span>
+    <a class="btn btn-outline map-caption__cta"
+      [href]="directionsUrl"
+      target="_blank"
+      rel="noopener">Cómo llegar</a>
+  </figcaption>
+</figure>

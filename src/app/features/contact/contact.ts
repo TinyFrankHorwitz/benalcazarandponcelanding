@@ -3,13 +3,14 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { PageHero } from '../../shared/components/page-hero/page-hero';
 import { SectionHeading } from '../../shared/components/section-heading/section-heading';
+import { MapLocation } from '../../shared/components/map-location/map-location';
 import { FIRM } from '../../shared/data/firm.data';
 import { LEGAL_SERVICES } from '../services/legal-services.data';
 
 @Component({
   selector: 'app-contact',
   standalone: true,
-  imports: [CommonModule, FormsModule, PageHero, SectionHeading],
+  imports: [CommonModule, FormsModule, PageHero, SectionHeading, MapLocation],
   templateUrl: './contact.html',
   styleUrl: './contact.scss'
 })

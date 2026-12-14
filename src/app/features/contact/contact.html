@@ -1,6 +1,13 @@
 <app-page-hero eyebrow="Contacto"
-  title="Hablemos de su caso"
-  subtitle="Primera consulta gratuita y sin compromiso. Cuéntenos su situación y le responderemos en menos de 24 horas hábiles.">
+  title="CONTÁCTANOS Y CUENTA CON EL RESPALDO DE UNA"
+  subtitle="firma íntegra, especializada, efectiva y de disponibilidad inmediata."
+  [image]="'./img/desk.jpg'" >
+<!--
+  <figure class="info-media">
+    <img src="./img/desk.jpg" width="1600" height="2397"
+      alt="Escritorio de un abogado durante una consulta">
+  </figure>
+  -->
 </app-page-hero>
 
 <section class="contact-body">
@@ -31,77 +38,17 @@
       </ul>
 
       <div class="info-note">
-        <strong>Primera consulta gratuita.</strong>
-        Evaluamos su situación y le decimos con honestidad si tiene caso.
+        <strong>CONTÁCTANOS Y CUENTA CON EL RESPALDO DE UNA</strong>
+        firma íntegra, especializada, efectiva y de disponibilidad inmediata.
       </div>
 
-      <figure class="info-media">
-        <img src="./img/signing.jpg" width="1600" height="2397"
-          alt="Firma de un documento legal durante una consulta">
-      </figure>
+      
     </aside>
 
-    <div class="contact-form-wrap">
-
-      <div class="success-panel" *ngIf="sent">
-        <span class="success-mark">✓</span>
-        <h3>Gracias, {{ model.name }}.</h3>
-        <p>
-          Hemos recibido su consulta sobre
-          <strong>{{ serviceLabel }}</strong>. Un abogado del despacho le
-          responderá en menos de 24 horas hábiles.
-        </p>
-        <button type="button" class="btn btn-outline" (click)="resetForm()">
-          Enviar otra consulta
-        </button>
-      </div>
-
-      <form #contactForm="ngForm" (ngSubmit)="contactForm.form.valid && onSubmit()"
-        *ngIf="!sent" novalidate>
-
-        <div class="form-row">
-          <div class="field">
-            <label for="name">Nombre completo *</label>
-            <input id="name" name="name" type="text" [(ngModel)]="model.name" required
-              autocomplete="name" placeholder="Su nombre">
-          </div>
-          <div class="field">
-            <label for="email">Correo electrónico *</label>
-            <input id="email" name="email" type="email" [(ngModel)]="model.email" required
-              email autocomplete="email" placeholder="nombre@correo.com">
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="field">
-            <label for="phone">Teléfono</label>
-            <input id="phone" name="phone" type="tel" [(ngModel)]="model.phone"
-              autocomplete="tel" placeholder="+593 ...">
-          </div>
-          <div class="field">
-            <label for="service">Área de interés *</label>
-            <select id="service" name="service" [(ngModel)]="model.service" required>
-              <option value="" disabled>Seleccione un servicio</option>
-              <option *ngFor="let service of services" [value]="service.id">
-                {{ service.name }}
-              </option>
-            </select>
-          </div>
-        </div>
-
-        <div class="field">
-          <label for="message">¿En qué podemos ayudarle? *</label>
-          <textarea id="message" name="message" rows="5" [(ngModel)]="model.message" required
-            placeholder="Describa brevemente su situación"></textarea>
-        </div>
-
-        <p class="form-note">
-          Sus datos se utilizan únicamente para responder su consulta.
-        </p>
-
-        <button type="submit" class="btn btn-primary">Enviar consulta</button>
-      </form>
-
-    </div>
+    <!-- Map Location  -->
+    <app-map-location
+      [location]="firm.location"
+      [address]="firm.address">
+    </app-map-location>
   </div>
 </section>

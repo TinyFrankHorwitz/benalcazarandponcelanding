@@ -4,42 +4,46 @@ import { Attorney, FirmInfo, FirmValue, Stat, Testimonial } from '../models/firm
 // (editar aquí los datos reales: nombre, contacto, equipo)
 
 export const FIRM: FirmInfo = {
-  name: 'Vidal & Asociados',
-  monogram: 'V&A',
-  tagline: 'Estudio Jurídico',
-  since: 1998,
-  address: 'Av. Amazonas N34-18 y Patria, Piso 8 — Quito',
-  phone: '+593 2 245 6789',
-  whatsapp: '593991234567',
+  name: 'B&P - abogados',
+  monogram: 'B&P',
+  tagline: 'Firma de Abogados',
+  since: 0,
+  address: 'Ignacio San Maria e330 y Núñez de Vela, edificio Metropoli Mezanine 2 — sector la carolina',
+  phone: '022923232',
+  whatsapp: '+593987162011',
   email: 'consultas@vidalasociados.ec',
-  hours: 'Lun a Vie · 08:30 – 18:00 · Sáb con cita previa',
+  hours: 'Lun a Vie · 07:00 – 18:00',
+  // Mapa de contacto: aquí se define el punto exacto del marcador
+  location: {
+    lat: -0.1788076570137114,
+    lng: -78.48727169848873,
+    zoom: 17,
+    apiKey: '', // ← clave de Google Maps API (vacío = OpenStreetMap sin clave)
+    markerTitle: 'B&P - Abogados',
+  },
 };
 
 export const ATTORNEYS: Attorney[] = [
   {
-    initials: 'HV',
-    name: 'Dra. Helena Vidal',
-    role: 'Directora y socia fundadora',
-    bio: 'Máster en Derecho Penal. Más de 25 años de ejercicio en defensa estratégica y derecho público. Profesora invitada de litigación oral.',
+    initials: 'JM',
+    name: 'José María Benalcázar Sánchez',
+    photo: '/img/jose-maria-benalcazar.jpg',
+    role: 'Socio · Derecho procesal y litigación oral',
+    bio: 'Abogado y socio de Benalcázar & Ponce desde 2015. Tiene maestrías en Derecho Procesal y Litigación Oral (UISEK) y en Derecho Procesal Penal y Litigación Oral (UIDE). También ejerce docencia técnica en la UDLA.',
   },
   {
-    initials: 'MP',
-    name: 'Lic. Marco Puente',
-    role: 'Socio · Derecho Corporativo',
-    bio: 'Estructuración societaria, fusiones y adquisiciones. Asesor de más de 120 empresas nacionales y extranjeras en sus operaciones locales.',
-  },
-  {
-    initials: 'AR',
-    name: 'Dra. Andrea Ríos',
-    role: 'Socia · Litigio y Conflictos',
-    bio: 'Árbitro certificada. Dirige la práctica de resolución de conflictos con foco en arbitraje comercial y litigio civil de alta complejidad.',
+    initials: 'JA',
+    name: 'Juan Antonio Benalcázar Sánchez',
+    photo: '/img/juan-antonio-benalcazar.jpg',
+    role: 'Abogado · Derecho penal y procesal',
+    bio: 'Abogado por la Universidad San Francisco de Quito, con maestría en Derecho Penal y Procesal Penal por la Universidad Carlos III de Madrid. Su trayectoria incluye trabajo en la Sala Penal de la Corte Provincial de Pichincha y asesoría jurídica en la Asamblea Nacional.',
   },
 ];
 
 export const STATS: Stat[] = [
-  { value: '28+', label: 'Años de trayectoria' },
-  { value: '1.500+', label: 'Casos atendidos' },
-  { value: '12', label: 'Áreas de práctica' },
+  { value: '2500+', label: 'Casos resueltos' },
+  { value: '5', label: 'Equipo de trabajo' },
+  { value: '9', label: 'Áreas de práctica' },
   { value: '96%', label: 'Clientes que recomiendan' },
 ];
 

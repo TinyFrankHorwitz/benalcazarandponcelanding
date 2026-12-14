@@ -7,7 +7,7 @@ import { LEGAL_SERVICES } from '../../../features/services/legal-services.data';
 @Component({
   selector: 'app-footer',
   standalone: true,
-  imports: [RouterLink, CommonModule],
+  imports: [CommonModule],
   templateUrl: './footer.html',
   styleUrl: './footer.scss'
 })

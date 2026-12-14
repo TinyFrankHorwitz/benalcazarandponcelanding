@@ -23,22 +23,12 @@
   text-decoration: none;
 }
 
-.monogram {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  background-color: var(--silver);
-  color: var(--jet-black-2);
-  font-family: var(--font-serif);
-  font-size: 1.35rem;
-  border-radius: 2px;
-}
-
-.monogram .amp {
-  font-size: 0.8em;
-  padding-inline: 1px;
+.logo-mark {
+  display: block;
+  flex: 0 0 auto;
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
 }
 
 .brand {

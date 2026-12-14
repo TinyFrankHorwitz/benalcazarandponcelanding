@@ -93,34 +93,6 @@ export const LEGAL_SERVICES: LegalService[] = [
     approach: 'Buscamos primero el acuerdo; litigamos solo cuando es necesario.',
   },
   {
-    id: 'medio-ambiente-energia',
-    icon: 'leaf',
-    name: 'Medio ambiente y energía',
-    shortDesc: 'Licenciamiento ambiental y proyectos de energía.',
-    longDesc:
-      'Acompañamos proyectos de energía y operaciones con impacto ambiental en su licenciamiento, evaluación de impacto y relación con las autoridades ambientales.',
-    highlights: [
-      'Licencias y permisos ambientales',
-      'Proyectos de generación renovable',
-      'Responsabilidad ambiental y sanciones',
-    ],
-    approach: 'Hacemos viable su proyecto dentro del marco legal vigente.',
-  },
-  {
-    id: 'contratacion-publica',
-    icon: 'landmark',
-    name: 'Contratación Pública y Administrativo',
-    shortDesc: 'Licitaciones y contratos con el Estado.',
-    longDesc:
-      'Representamos a contratistas estatales y privados en procesos de selección, contratos públicos, reclamaciones y contencioso administrativo.',
-    highlights: [
-      'Procesos de licitación y selección',
-      'Reclamaciones y recursos administrativos',
-      'Contencioso administrativo',
-    ],
-    approach: 'Conocemos el procedimiento público y sus plazos críticos.',
-  },
-  {
     id: 'resolucion-de-conflictos',
     icon: 'scale',
     name: 'Resolución de conflictos',
@@ -148,21 +120,6 @@ export const LEGAL_SERVICES: LegalService[] = [
       'Acciones por prestaciones laborales',
     ],
     approach: 'Cumplimiento laboral hoy, cero sorpresas mañana.',
-  },
-  {
-    id: 'deportivo',
-    icon: 'trophy',
-    name: 'Deportivo',
-    shortDesc: 'Contratos de atletas, clubes y federaciones.',
-    longDesc:
-      'Negociamos contratos de talento deportivo, patrocinios, transferencias y resolvemos controversias ante federaciones y tribunales deportivos.',
-    highlights: [
-      'Contratos de jugadores y entrenadores',
-      'Patrocinios y derechos de imagen',
-      'Controversias ante federaciones',
-    ],
-    approach:
-      'El deporte también se rige por reglas; nosotros las dominamos.',
   },
   {
     id: 'constitucional',

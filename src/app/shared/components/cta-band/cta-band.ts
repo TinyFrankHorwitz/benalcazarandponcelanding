@@ -10,10 +10,10 @@ import { CommonModule } from '@angular/common';
   styleUrl: './cta-band.scss'
 })
 export class CtaBand {
-  @Input() eyebrow = 'Primera consulta gratuita';
+  @Input() eyebrow = '';
   @Input() title = 'Cuéntenos su caso. Nosotros escuchamos.';
   @Input() text =
-    'Agende una conversación con nuestro equipo y reciba una primera evaluación de su situación, sin costo ni compromiso.';
+    '';
   @Input() buttonLabel = 'Agendar consulta';
   @Input() link = '/contacto';
 }

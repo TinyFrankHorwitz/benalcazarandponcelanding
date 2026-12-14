@@ -3,21 +3,27 @@
    La paleta se importa desde ../../newassets/palette.scss,
    única fuente de color de este proyecto.
    ============================================================ */
-@use '../../newassets/palette';
+@use './palette.scss';
 
 :root {
   /* Tipografías: serif para el tono solemne del despacho */
   --font-serif: 'Palatino Linotype', Palatino, 'Iowan Old Style', Charter, Georgia, 'Times New Roman', serif;
   --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 
-  /* Alias semánticos sobre la paleta */
-  --color-bg: var(--jet-black-2);
-  --color-surface: var(--jet-black);
-  --color-surface-alt: var(--dark-slate-grey);
-  --color-text: var(--silver);
-  --color-muted: var(--ebony);
-  --color-line: rgba(202, 204, 201, 0.16);
-  --color-line-strong: rgba(202, 204, 201, 0.35);
+  /* Alias semánticos mapeados a la nueva paleta Coolors */
+  --color-bg: var(--black);               /* #06070C — Fondo principal oscuro */
+  --color-surface: var(--ink-black);      /* #171B25 — Tarjetas / secciones elevadas */
+  --color-surface-alt: var(--deep-mocha); /* #473E3B — Superficies secundarias cálidas */
+  --color-text: var(--soft-apricot);      /* #F0D4B4 — Texto principal cálido */
+  --color-muted: var(--gunmetal);         /* #414249 — Texto secundario / sutil */
+
+  /* Líneas y bordes basados en --soft-apricot (#F0D4B4 -> rgb: 240, 212, 180) */
+  --color-line: rgba(240, 212, 180, 0.16);
+  --color-line-strong: rgba(240, 212, 180, 0.35);
+
+  /* Compatibilidad con componentes existentes (ej. .eyebrow, botones) */
+  --silver: var(--soft-apricot);
+  --jet-black-2: var(--black);
 
   --container-width: 1140px;
   --header-height: 76px;
@@ -64,19 +70,17 @@ a {
 
 img {
   max-width: 100%;
-  /* Sin esto, el atributo height del HTML distorsiona la imagen
-     cuando el CSS cambia su ancho (width: 100%) */
   height: auto;
   display: block;
 }
 
 ::selection {
-  background: var(--silver);
-  color: var(--jet-black-2);
+  background: var(--color-text);
+  color: var(--color-bg);
 }
 
 :focus-visible {
-  outline: 2px solid var(--silver);
+  outline: 2px solid var(--color-text);
   outline-offset: 3px;
 }
 
@@ -109,8 +113,8 @@ img {
 }
 
 .btn-primary {
-  background-color: var(--silver);
-  color: var(--jet-black-2);
+  background-color: var(--color-text);
+  color: var(--color-bg);
 }
 
 .btn-primary:hover {
@@ -125,7 +129,7 @@ img {
 }
 
 .btn-outline:hover {
-  border-color: var(--silver);
-  background-color: rgba(202, 204, 201, 0.08);
+  border-color: var(--color-text);
+  background-color: rgba(240, 212, 180, 0.08);
   transform: translateY(-2px);
 }

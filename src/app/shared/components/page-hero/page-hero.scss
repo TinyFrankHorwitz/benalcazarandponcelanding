@@ -15,12 +15,15 @@
   content: '';
   position: absolute;
   inset: 0;
+  /* 
   background: linear-gradient(
     100deg,
-    rgba(38, 52, 68, 0.92) 0%,
-    rgba(30, 50, 56, 0.78) 55%,
-    rgba(30, 50, 56, 0.5) 100%
+    rgba(38, 52, 68, 0.264) 0%,
+    rgba(30, 50, 56, 0.345) 55%,
+    rgba(30, 50, 56, 0.148) 100%
   );
+   */
+  
   pointer-events: none;
 }
 
@@ -58,8 +61,10 @@
 .eyebrow::before {
   content: '';
   display: inline-block;
-  width: 28px;
-  height: 1px;
+  width: 6px; 
+  height: 6px; 
+  border-radius: 50%;              // Thicker line (was 1px)
+  background-color: var(--color-muted); ;
   margin-right: 10px;
   vertical-align: middle;
   background-color: var(--silver);

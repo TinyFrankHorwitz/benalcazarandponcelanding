@@ -12,7 +12,7 @@
       rgba(30, 50, 56, 0.5) 70%,
       rgba(30, 50, 56, 0.15) 100%
     ),
-    url('/public/img/hero-office.jpg');
+    url('/public/img/hero_office.jpg');
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--color-line);
@@ -20,7 +20,7 @@
 
 /* Monograma de marca como marca de agua */
 .home-hero::before {
-  content: 'V&A';
+  content: 'B&P';
   position: absolute;
   right: -2%;
   bottom: -18%;
@@ -69,11 +69,12 @@
 .eyebrow::before {
   content: '';
   display: inline-block;
-  width: 28px;
-  height: 1px;
-  margin-right: 10px;
+  width: 6px; 
+  height: 6px; 
+  border-radius: 50%;              // Thicker line (was 1px)
+  background-color: var(--color-muted); // Custom color instead of var(--silver)
+  margin-right: 12px;       // Space between block and text
   vertical-align: middle;
-  background-color: var(--silver);
 }
 
 .hero-copy h1 {

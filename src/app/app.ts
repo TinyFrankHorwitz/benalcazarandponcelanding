@@ -12,5 +12,5 @@ import { FloatingContact } from './shared/components/floating-contact/floating-c
   styleUrl: './app.scss'
 })
 export class App {
-  protected readonly title = signal('Vidal & Asociados');
+  protected readonly title = signal('B&P Abogados');
 }

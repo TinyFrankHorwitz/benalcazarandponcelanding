@@ -8,7 +8,7 @@ import { ATTORNEYS, FIRM, VALUES } from '../../shared/data/firm.data';
 @Component({
   selector: 'app-about',
   standalone: true,
-  imports: [CommonModule, PageHero, SectionHeading, CtaBand],
+  imports: [CommonModule, SectionHeading, CtaBand],
   templateUrl: './about.html',
   styleUrl: './about.scss'
 })

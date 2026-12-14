@@ -1,0 +1,31 @@
+<section class="article-section" *ngIf="entry; else missingEntry">
+  <article class="article container">
+    <a class="back-link" routerLink="/blog"><span aria-hidden="true">←</span> Volver al blog</a>
+    <div class="article-meta">
+      <span class="blog-category">{{ entry.category }}</span>
+      <time>{{ entry.date }}</time>
+    </div>
+    <h1>{{ entry.title }}</h1>
+
+    <div class="author">
+      <img [src]="entry.authorPhoto" [alt]="'Foto de ' + entry.author" />
+      <div><span class="author-label">Autor</span><strong>{{ entry.author }}</strong></div>
+    </div>
+
+    <div class="article-body">
+      <p *ngFor="let paragraph of entry.paragraphs">{{ paragraph }}</p>
+    </div>
+
+    <a class="btn btn-outline bottom-back" routerLink="/blog">Volver al blog</a>
+  </article>
+</section>
+
+<ng-template #missingEntry>
+  <section class="article-section">
+    <div class="article container missing-entry">
+      <span class="eyebrow">Publicación no encontrada</span>
+      <h1>No encontramos este artículo</h1>
+      <a class="btn btn-outline" routerLink="/blog">Volver al blog</a>
+    </div>
+  </section>
+</ng-template>

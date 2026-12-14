@@ -12,7 +12,7 @@
 .fc-panel {
   width: 280px;
   padding: 1.25rem 1.35rem;
-  background-color: var(--jet-black);
+  background-color: var(--color-bg);
   border: 1px solid var(--color-line-strong);
   border-radius: 4px;
   box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
@@ -74,4 +74,16 @@
 .fc-toggle:hover {
   transform: translateY(-3px);
   background-color: #ffffff;
+}
+
+/* Icono WhatsApp descargado (public/img/whatsapp-icon.svg):
+   26px dentro del botón de 58px mantiene el mismo peso visual
+   que el glifo anterior. El SVG escala sin deformarse. */
+.fc-toggle__icon {
+  display: block;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
 }

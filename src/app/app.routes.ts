@@ -4,6 +4,8 @@ import { Services } from './features/services/services';
 import { ServiceDetail } from './features/services/service-detail/service-detail';
 import { About } from './features/about/about';
 import { Contact } from './features/contact/contact';
+import { BlogList } from './features/blog/blog-list/blog-list';
+import { BlogDetail } from './features/blog/blog-detail/blog-detail';
 
 export const routes: Routes = [
   { path: '', component: Home, pathMatch: 'full' },
@@ -11,6 +13,8 @@ export const routes: Routes = [
   { path: 'servicios/:id', component: ServiceDetail },
   { path: 'nosotros', component: About },
   { path: 'contacto', component: Contact },
+  { path: 'blog', component: BlogList },
+  { path: 'blog/:slug', component: BlogDetail },
 
   { path: '**', redirectTo: '' }
 ];

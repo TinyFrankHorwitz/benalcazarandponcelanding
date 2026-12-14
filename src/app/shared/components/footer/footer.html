@@ -2,13 +2,16 @@
   <div class="container footer-grid">
 
     <div class="footer-brand">
-      <span class="monogram">V<span class="amp">&amp;</span>A</span>
+      <img class="logo-mark" src="/img/bp-logo.svg" alt="B&amp;P Abogados">
+      <!--
       <p class="footer-blurb">
         Estudio jurídico comprometido con la defensa estratégica de personas y
         empresas. {{ firm.since }}–{{ year }}.
       </p>
+      -->
     </div>
-
+    
+    <!--
     <div class="footer-col">
       <h4>Servicios</h4>
       <ul>
@@ -28,17 +31,29 @@
         <li><a routerLink="/contacto">Contacto</a></li>
       </ul>
     </div>
-
+    -->
+    
     <div class="footer-col">
       <h4>Contacto</h4>
-      <address>
-        <span>{{ firm.address }}</span>
+      <div class="footer-contact">
         <a [href]="'tel:' + firm.phone.replace(/\s/g, '')">{{ firm.phone }}</a>
         <a [href]="'mailto:' + firm.email">{{ firm.email }}</a>
-        <span class="footer-hours">{{ firm.hours }}</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Dirección</h4>
+      <address>
+        <span>{{ firm.address }}</span>
       </address>
     </div>
-
+    <div class="footer-col">
+        <h4>Horario</h4>
+        <div class="def">
+        
+          <span>{{ firm.hours }}</span>
+        </div>
+        
+    </div>
   </div>
 
   <div class="container footer-bottom">
