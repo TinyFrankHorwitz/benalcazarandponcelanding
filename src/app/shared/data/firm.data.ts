@@ -27,14 +27,14 @@ export const ATTORNEYS: Attorney[] = [
   {
     initials: 'JM',
     name: 'José María Benalcázar Sánchez',
-    photo: '/img/jose-maria-benalcazar.jpg',
+    photo: './img/jose-maria-benalcazar.jpg',
     role: 'Socio · Derecho procesal y litigación oral',
     bio: 'Abogado y socio de Benalcázar & Ponce desde 2015. Tiene maestrías en Derecho Procesal y Litigación Oral (UISEK) y en Derecho Procesal Penal y Litigación Oral (UIDE). También ejerce docencia técnica en la UDLA.',
   },
   {
     initials: 'JA',
     name: 'Juan Antonio Benalcázar Sánchez',
-    photo: '/img/juan-antonio-benalcazar.jpg',
+    photo: './img/juan-antonio-benalcazar.jpg',
     role: 'Abogado · Derecho penal y procesal',
     bio: 'Abogado por la Universidad San Francisco de Quito, con maestría en Derecho Penal y Procesal Penal por la Universidad Carlos III de Madrid. Su trayectoria incluye trabajo en la Sala Penal de la Corte Provincial de Pichincha y asesoría jurídica en la Asamblea Nacional.',
   },
