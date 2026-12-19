@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
 import { Home } from './features/home/home';
-import { Services } from './features/services/services';
+import { ServicesOverview } from './features/services/services-overview/services-overview';
 import { ServiceDetail } from './features/services/service-detail/service-detail';
 import { About } from './features/about/about';
 import { Contact } from './features/contact/contact';
@@ -9,7 +9,7 @@ import { BlogDetail } from './features/blog/blog-detail/blog-detail';
 
 export const routes: Routes = [
   { path: '', component: Home, pathMatch: 'full' },
-  { path: 'servicios', component: Services },
+  { path: 'servicios', component: ServicesOverview },
   { path: 'servicios/:id', component: ServiceDetail },
   { path: 'nosotros', component: About },
   { path: 'contacto', component: Contact },

@@ -1,5 +1,5 @@
 <section class="page-hero" [class.page-hero--image]="image !== ''"
-  [style.background-image]="image ? 'url(' + image + ')' : null">
+  [style.--hero-image]="image ? 'url(' + image + ')' : null">
   <div class="container">
     <span class="eyebrow" *ngIf="eyebrow">{{ eyebrow }}</span>
     <h1>{{ title }}</h1>

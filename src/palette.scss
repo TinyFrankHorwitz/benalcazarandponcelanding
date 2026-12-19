@@ -2,7 +2,7 @@
 :root {
     --black: #12141e;
     --gunmetal: #a3a5b6;
-    --soft-apricot: #F0D4B4ff;
+    --soft-apricot: rgb(255, 255, 255);
     --deep-mocha: #473E3Bff;
     --ink-black: #171B25ff;
 }
@@ -10,17 +10,17 @@
 :root {
     --black: #12141e;
     --gunmetal: #a3a5b6;
-    --soft-apricot: #F0D4B4ff;
+    --soft-apricot: #ffffff;
     --deep-mocha: #473E3Bff;
     --ink-black: #171B25ff;
 }
-
+//--soft-apricot: #F0D4B4ff;
 
 /* CSS HSL */
 :root {
     --black: hsla(230, 25%, 9%, 1);
     --gunmetal: hsla(234, 12%, 68%,1);
-    --soft-apricot: hsla(32, 67%, 82%, 1);
+    --soft-apricot: hsl(0, 0%, 100%);
     --deep-mocha: hsla(15, 9%, 25%, 1);
     --ink-black: hsla(223, 23%, 12%, 1);
 }
@@ -28,21 +28,21 @@
 /* SCSS HEX */
 $black: #12141e;
 $gunmetal: #a3a5b6;
-$soft-apricot: #F0D4B4ff;
+$soft-apricot: #ffffff;
 $deep-mocha: #473E3Bff;
 $ink-black: #171B25ff;
 
 /* SCSS HSL */
 $black: hsla(230, 25%, 9%, 1);
 $gunmetal: hsla(234, 12%, 68%,1);
-$soft-apricot: hsla(32, 67%, 82%, 1);
+$soft-apricot: rgb(255, 255, 255);
 $deep-mocha: hsla(15, 9%, 25%, 1);
 $ink-black: hsla(223, 23%, 12%, 1);
 
 /* SCSS RGB */
 $black: rgba(18, 20, 30, 1);
 $gunmetal: rgba(163, 165, 182, 1);
-$soft-apricot: rgba(240, 212, 180, 1);
+$soft-apricot: rgb(255, 255, 255);
 $deep-mocha: rgba(71, 62, 59, 1);
 $ink-black: rgba(23, 27, 37, 1);
 

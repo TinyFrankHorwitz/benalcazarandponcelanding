@@ -1,0 +1,31 @@
+<app-page-hero image="./img/courthouse.jpg" eyebrow="Áreas de práctica"
+  title="Doce áreas, un mismo estándar de defensa"
+  subtitle="Elija el área de derecho en la que necesita apoyo y conozca cómo trabajamos, paso a paso.">
+</app-page-hero>
+
+<section class="services-list">
+  <div class="container">
+    <app-section-heading eyebrow="Servicios"
+      title="Todas nuestras áreas de práctica"
+      subtitle="Cada asunto es atendido por un abogado responsable de su área, con respuesta en menos de 24 horas hábiles.">
+    </app-section-heading>
+
+    <div class="services-grid">
+      <article class="service-card" *ngFor="let service of services; let i = index">
+        <a class="service-image" [routerLink]="['/servicios', service.id]" [attr.aria-label]="'Conocer más: ' + service.name">
+          <img [src]="images[service.id]" [alt]="'Libros jurídicos para ' + service.name" [loading]="i < 3 ? 'eager' : 'lazy'" width="1200" height="800">
+        </a>
+        <div class="service-content">
+          <div class="service-title-row">
+            <lucide-icon [name]="service.icon" [size]="25" aria-hidden="true"></lucide-icon>
+            <h3>{{ service.name }}</h3>
+          </div>
+          <p>{{ service.shortDesc }}</p>
+          <a class="service-link" [routerLink]="['/servicios', service.id]">Conocer más <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<app-cta-band></app-cta-band>

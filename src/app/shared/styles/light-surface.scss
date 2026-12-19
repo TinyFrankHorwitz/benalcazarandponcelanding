@@ -1,0 +1,52 @@
+/* ============================================================
+   light-surface — mixin reutilizable de "superficie blanca"
+
+   Pinta de blanco una sección existente SIN tocar su composición,
+   su layout ni su marcado: solo cambia color.
+
+   Cómo consigue el contraste:
+   - pinta el fondo de la sección de blanco
+   - reescribe las variables semánticas de la paleta SOLO dentro de
+     esa sección (las variables CSS heredan por la estructura del DOM,
+     así que alcanzan a todos los textos, iconos, bordes y botones ya
+     existentes, incluidos los de los componentes hijos)
+   - el header, el footer, el body (fondo azulado) y las secciones con
+     fotografía no incluyen este mixin, por lo que quedan intactos
+
+   Uso:
+     @use '.../styles/light-surface' as *;
+
+     .mi-seccion {
+       @include light-surface;
+     }
+   ============================================================ */
+
+@mixin light-surface {
+  background-color: white;
+  color: var(--color-text);
+
+  /* Paleta reescrita localmente (no afecta al header ni al body) */
+  --color-text: #171b25; /* títulos y texto principal — casi negro azulado */
+  --color-muted: #55585f; /* texto secundario — gris oscuro legible en blanco */
+  --color-line: rgba(23, 27, 37, 0.16); /* líneas y bordes */
+  --color-line-strong: rgba(23, 27, 37, 0.35);
+  --color-bg: #ffffff; /* texto sobre botón primario / selección */
+  --silver: #171b25; /* acentos claros usados como texto/icono */
+  --jet-black: #ffffff; /* superficies anidadas (tarjetas, stats) */
+  --jet-black-2: #ffffff;
+
+  /* El botón primario conserva el acento de marca (durazno),
+     ahora con texto oscuro para que lea bien sobre el blanco */
+  .btn-primary {
+    background-color: #f0d4b4;
+    color: #171b25;
+  }
+
+  .btn-primary:hover {
+    background-color: #e4c19a;
+  }
+
+  .btn-outline:hover {
+    background-color: rgba(23, 27, 37, 0.05);
+  }
+}

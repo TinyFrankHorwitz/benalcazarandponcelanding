@@ -7,20 +7,45 @@
      la fotografía queda visible hacia la derecha */
   background-image: linear-gradient(
       95deg,
-      rgba(30, 50, 56, 0.96) 0%,
-      rgba(30, 50, 56, 0.88) 45%,
-      rgba(30, 50, 56, 0.5) 70%,
+      var(--color-bg) 0%,
+      rgba(17, 14, 30, 0.88) 45%,
+      var(--color-bg) 70%,
       rgba(30, 50, 56, 0.15) 100%
-    ),
-    url('/public/img/hero_office.jpg');
+    );
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--color-line);
 }
 
+.home-hero-image {
+  position: absolute;
+  inset: 0;
+  background: url('/public/img/hero_office.jpg') center / cover no-repeat;
+  transform: scale(1);
+  animation: home-hero-slow-zoom 8.5s ease-out both;
+  pointer-events: none;
+}
+
+.home-hero-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    95deg,
+    var(--color-bg) 0%,
+    rgba(17, 14, 30, 0.88) 45%,
+    var(--color-bg) 70%,
+    rgba(30, 50, 56, 0.15) 100%
+  );
+}
+
+@keyframes home-hero-slow-zoom {
+  to { transform: scale(1.055); }
+}
+
 /* Monograma de marca como marca de agua */
 .home-hero::before {
-  content: 'B&P';
+  content: 'Benalcázar & Ponce Abogados';
   position: absolute;
   right: -2%;
   bottom: -18%;
@@ -30,6 +55,7 @@
   color: var(--silver);
   opacity: 0.04;
   pointer-events: none;
+  z-index: 1;
 }
 
 .home-hero::after {
@@ -45,6 +71,7 @@
     rgba(46, 65, 59, 0) 70%
   );
   pointer-events: none;
+  z-index: 1;
 }
 
 .hero-grid {
@@ -175,4 +202,8 @@
   .hero-copy h1 {
     max-width: 100%;
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-image { animation: none; }
 }

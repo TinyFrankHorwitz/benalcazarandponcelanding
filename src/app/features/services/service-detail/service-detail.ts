@@ -15,7 +15,7 @@ import { LEGAL_SERVICES } from '../legal-services.data';
 })
 export class ServiceDetail implements OnInit {
   service?: LegalService;
-  accentColor: string = '#CACCC9'; // Plata por defecto (paleta del despacho)
+  accentColor: string = '#473E3B'; // Tono oscuro de la paleta: contraste sobre superficie blanca
 
   constructor(
     private route: ActivatedRoute,

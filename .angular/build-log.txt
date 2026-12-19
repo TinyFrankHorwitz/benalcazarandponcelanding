@@ -1,0 +1,3 @@
+npm notice run lawyer-landing@0.0.0 npx
+npm notice run ng build --configuration development --output-path .angular/hero-font-check
+> Building...

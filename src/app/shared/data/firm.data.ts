@@ -4,11 +4,11 @@ import { Attorney, FirmInfo, FirmValue, Stat, Testimonial } from '../models/firm
 // (editar aquí los datos reales: nombre, contacto, equipo)
 
 export const FIRM: FirmInfo = {
-  name: 'B&P - abogados',
-  monogram: 'B&P',
+  name: 'Benalcázar & Ponce Abogados',
+  monogram: 'Benalcázar & Ponce Abogados',
   tagline: 'Firma de Abogados',
   since: 0,
-  address: 'Ignacio San Maria e330 y Núñez de Vela, edificio Metropoli Mezanine 2 — sector la carolina',
+  address: 'Ignacio San Maria e330 y Núñez de Vela, edificio Metropoli Mezanine 2 — SECTOR LA CAROLINA',
   phone: '022923232',
   whatsapp: '+593987162011',
   email: 'consultas@vidalasociados.ec',
@@ -19,7 +19,7 @@ export const FIRM: FirmInfo = {
     lng: -78.48727169848873,
     zoom: 17,
     apiKey: '', // ← clave de Google Maps API (vacío = OpenStreetMap sin clave)
-    markerTitle: 'B&P - Abogados',
+    markerTitle: 'Benalcázar & Ponce Abogados',
   },
 };
 
@@ -41,7 +41,7 @@ export const ATTORNEYS: Attorney[] = [
 ];
 
 export const STATS: Stat[] = [
-  { value: '2500+', label: 'Casos resueltos' },
+  { value: '5000+', label: 'Casos resueltos' },
   { value: '5', label: 'Equipo de trabajo' },
   { value: '9', label: 'Áreas de práctica' },
   { value: '96%', label: 'Clientes que recomiendan' },

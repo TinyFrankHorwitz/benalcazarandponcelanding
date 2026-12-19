@@ -1,6 +1,8 @@
+@use '../../shared/styles/light-surface' as *;
+
 .services-list {
   padding-block: 5rem;
-  background-color: var(--jet-black-2);
+  @include light-surface;
 }
 
 .services-grid {

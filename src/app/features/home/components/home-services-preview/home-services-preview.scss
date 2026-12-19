@@ -1,6 +1,8 @@
+@use '../../../../shared/styles/light-surface' as *;
+
 .services-preview {
   padding-block: 5rem;
-  background-color: var(--jet-black-2);
+  @include light-surface;
 }
 
 .preview-head {
@@ -30,6 +32,7 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
+  
 }
 
 @media (max-width: 900px) {

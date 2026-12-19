@@ -1,11 +1,14 @@
+@use '../../../shared/styles/light-surface' as *;
+
 .detail-hero {
   position: relative;
   overflow: hidden;
   padding-block: 4.5rem 4rem;
-  background-color: var(--jet-black);
+  @include light-surface;
   border-bottom: 1px solid var(--color-line);
 }
 
+/* Halo decorativo: en la superficie blanca se anula para no teñir el fondo */
 .detail-hero::after {
   content: '';
   position: absolute;
@@ -13,11 +16,7 @@
   right: -10%;
   width: 50%;
   height: 160%;
-  background: radial-gradient(
-    ellipse at center,
-    rgba(46, 65, 59, 0.55) 0%,
-    rgba(46, 65, 59, 0) 70%
-  );
+  background: none;
   pointer-events: none;
 }
 
@@ -88,7 +87,7 @@
 
 .detail-body {
   padding-block: 4.5rem;
-  background-color: var(--jet-black-2);
+  @include light-surface;
 }
 
 .detail-grid {
@@ -126,7 +125,7 @@
 
 .approach {
   padding: 2.25rem;
-  background-color: rgba(38, 52, 68, 0.6);
+  background-color: transparent;
   border: 1px solid var(--color-line);
   border-radius: 4px;
 }

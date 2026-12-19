@@ -1,0 +1,21 @@
+{
+  "routes": {
+    "/": {},
+    "/blog": {},
+    "/blog/acuerdos-familiares-y-mediacion": {},
+    "/blog/contratos-comerciales-sin-sorpresas": {},
+    "/blog/que-hacer-ante-una-cobranza": {},
+    "/contacto": {},
+    "/nosotros": {},
+    "/servicios": {},
+    "/servicios/constitucional": {},
+    "/servicios/corporativo": {},
+    "/servicios/familia": {},
+    "/servicios/inmobiliario": {},
+    "/servicios/laboral": {},
+    "/servicios/penal": {},
+    "/servicios/propiedad-intelectual": {},
+    "/servicios/recuperacion-de-cartera": {},
+    "/servicios/resolucion-de-conflictos": {}
+  }
+}
