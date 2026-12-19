@@ -1,16 +1,16 @@
 <footer class="main-footer">
   <div class="container footer-grid">
-
+<!--
     <div class="footer-brand">
-      <!--<img class="logo-mark" src="./img/bp-logo.svg" alt="Benalcázar & Ponce Abogados">-->
+      <img class="logo-mark" src="./img/bp-logo.svg" alt="Benalcázar & Ponce Abogados">-->
       <!--
       <p class="footer-blurb">
         Estudio jurídico comprometido con la defensa estratégica de personas y
         empresas. {{ firm.since }}–{{ year }}.
       </p>
-      -->
-    </div>
     
+    </div>
+      -->
     <!--
     <div class="footer-col">
       <h4>Servicios</h4>
@@ -37,7 +37,12 @@
       <h4>Contacto</h4>
       <div class="footer-contact">
         <a [href]="'tel:' + firm.phone.replace(/\s/g, '')">{{ firm.phone }}</a>
-        <a [href]="'mailto:' + firm.email">{{ firm.email }}</a>
+        <a [href]="'https://wa.me/' + firm.whatsapp" target="_blank" rel="noopener">
+          {{ firm.whatsapp }}
+        </a>
+        @if(firm.email && firm.email.length > 0) {
+          <a [href]="'mailto:' + firm.email">{{ firm.email }}</a>
+        }
       </div>
     </div>
     <div class="footer-col">

@@ -29,7 +29,9 @@
         </li>
         <li>
           <span class="info-label">Correo</span>
-          <a [href]="'mailto:' + firm.email">{{ firm.email }}</a>
+          @if(firm.email && firm.email.length > 0) {
+            <a [href]="'mailto:' + firm.email">{{ firm.email }}</a>
+          }
         </li>
         <li>
           <span class="info-label">Horario</span>

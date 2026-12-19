@@ -11,7 +11,7 @@ export const FIRM: FirmInfo = {
   address: 'Ignacio San Maria e330 y Núñez de Vela, edificio Metropoli Mezanine 2 — SECTOR LA CAROLINA',
   phone: '022923232',
   whatsapp: '+593987162011',
-  email: 'consultas@vidalasociados.ec',
+  email: '',
   hours: 'Lun a Vie · 07:00 – 18:00',
   // Mapa de contacto: aquí se define el punto exacto del marcador
   location: {
