@@ -31,4 +31,7 @@ jobs:
           git config --global user.email "frank_losa@outlook.com"
 
       - name: Deploy to GitHub Pages
-        run: npx ng deploy --base-href=/benalcazarandponcelanding/
+        run: >
+          npx ng deploy 
+          --base-href=/benalcazarandponcelanding/ 
+          --repo=https://x-access-token:${{ secrets.GITHUB_TOKEN }}@https://github.com{{ github.repository }}.git
