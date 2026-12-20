@@ -93,16 +93,6 @@
   color: var(--color-muted);
 }
 
-.eyebrow::before {
-  content: '';
-  display: inline-block;
-  width: 6px; 
-  height: 6px; 
-  border-radius: 50%;              // Thicker line (was 1px)
-  background-color: var(--color-muted); // Custom color instead of var(--silver)
-  margin-right: 12px;       // Space between block and text
-  vertical-align: middle;
-}
 
 .hero-copy h1 {
   max-width: 15ch;

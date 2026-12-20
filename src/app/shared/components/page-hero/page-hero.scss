@@ -58,17 +58,7 @@
   color: var(--color-muted);
 }
 
-.eyebrow::before {
-  content: '';
-  display: inline-block;
-  width: 6px; 
-  height: 6px; 
-  border-radius: 50%;              // Thicker line (was 1px)
-  background-color: var(--color-muted); ;
-  margin-right: 10px;
-  vertical-align: middle;
-  background-color: var(--silver);
-}
+
 
 .page-hero h1 {
   max-width: 18ch;
