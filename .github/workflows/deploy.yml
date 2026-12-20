@@ -32,6 +32,6 @@ jobs:
 
       - name: Deploy to GitHub Pages
         run: >
-          npx ng deploy 
-          --base-href=/benalcazarandponcelanding/ 
+          npx ng deploy --
+          --base-href=/benalcazarandponcelanding/
           --repo=https://x-access-token:${{ secrets.GITHUB_TOKEN }}@https://github.com{{ github.repository }}.git
