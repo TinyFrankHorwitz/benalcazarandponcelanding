@@ -13,8 +13,8 @@ export const routes: Routes = [
   { path: 'servicios/:id', component: ServiceDetail },
   { path: 'nosotros', component: About },
   { path: 'contacto', component: Contact },
-  { path: 'blog', component: BlogList },
-  { path: 'blog/:slug', component: BlogDetail },
+  //{ path: 'blog', component: BlogList },
+  //{ path: 'blog/:slug', component: BlogDetail },
 
   { path: '**', redirectTo: '' }
 ];

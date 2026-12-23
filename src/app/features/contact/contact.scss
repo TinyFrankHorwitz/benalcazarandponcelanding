@@ -7,9 +7,13 @@
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   gap: 4rem;
   align-items: start;
+}
+
+.contact-grid > * {
+  min-width: 0;
 }
 
 /* --- Columna de información --- */

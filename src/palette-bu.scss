@@ -1,0 +1,58 @@
+/* Coolors Exported Palette - https://coolors.co/06070c-414249-f0d4b4-473e3b-171b25 */
+:root {
+    --black: #12141e;
+    --gunmetal: #a3a5b6;
+    --soft-apricot: rgb(255, 255, 255);
+    --deep-mocha: #473E3Bff;
+    --ink-black: #171B25ff;
+}
+/* CSS HEX */
+:root {
+    --black: #12141e;
+    --gunmetal: #a3a5b6;
+    --soft-apricot: #ffffff;
+    --deep-mocha: #473E3Bff;
+    --ink-black: #171B25ff;
+}
+//--soft-apricot: #F0D4B4ff;
+
+/* CSS HSL */
+:root {
+    --black: hsla(230, 25%, 9%, 1);
+    --gunmetal: hsla(234, 12%, 68%,1);
+    --soft-apricot: hsl(0, 0%, 100%);
+    --deep-mocha: hsla(15, 9%, 25%, 1);
+    --ink-black: hsla(223, 23%, 12%, 1);
+}
+
+/* SCSS HEX */
+$black: #12141e;
+$gunmetal: #a3a5b6;
+$soft-apricot: #ffffff;
+$deep-mocha: #473E3Bff;
+$ink-black: #171B25ff;
+
+/* SCSS HSL */
+$black: hsla(230, 25%, 9%, 1);
+$gunmetal: hsla(234, 12%, 68%,1);
+$soft-apricot: rgb(255, 255, 255);
+$deep-mocha: hsla(15, 9%, 25%, 1);
+$ink-black: hsla(223, 23%, 12%, 1);
+
+/* SCSS RGB */
+$black: rgba(18, 20, 30, 1);
+$gunmetal: rgba(163, 165, 182, 1);
+$soft-apricot: rgb(255, 255, 255);
+$deep-mocha: rgba(71, 62, 59, 1);
+$ink-black: rgba(23, 27, 37, 1);
+
+/* SCSS Gradient */
+$gradient-top: linear-gradient(0deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-right: linear-gradient(90deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-bottom: linear-gradient(180deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-left: linear-gradient(270deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-top-right: linear-gradient(45deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-bottom-right: linear-gradient(135deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-top-left: linear-gradient(225deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-bottom-left: linear-gradient(315deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);
+$gradient-radial: radial-gradient(#06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);

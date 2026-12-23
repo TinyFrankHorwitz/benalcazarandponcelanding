@@ -6,6 +6,8 @@ import { SectionHeading } from '../../shared/components/section-heading/section-
 import { MapLocation } from '../../shared/components/map-location/map-location';
 import { FIRM } from '../../shared/data/firm.data';
 import { LEGAL_SERVICES } from '../services/legal-services.data';
+import { formatPhoneHref } from '../../shared/modules/utils';
+
 
 @Component({
   selector: 'app-contact',
@@ -18,7 +20,7 @@ export class Contact {
   firm = FIRM;
   services = LEGAL_SERVICES;
   sent = false;
-
+  formatPhoneHref = formatPhoneHref;
   model = {
     name: '',
     email: '',

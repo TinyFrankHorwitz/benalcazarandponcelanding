@@ -1,5 +1,5 @@
-<section class="home-hero">
-  <div class="home-hero-image" aria-hidden="true"></div>
+<section class="home-hero" [class.home-hero--image]="image !== ''"
+  [style.--hero-image]="image ? 'url(' + image + ')' : null">
   <div class="container hero-grid">
 
     <div class="hero-copy">
@@ -10,7 +10,7 @@
         Asesoría legal con <em>experiencia</em>, estrategia y compromiso.
       </h1>
       <p class="lead">
-        Defendemos personas y empresas en 9 áreas del derecho. Cada caso se
+        Representamos a personas y empresas con un respaldo legal integral. Cada caso se
         planea antes de dar el primer paso, y cada cliente sabe en todo momento
         dónde está el suyo.
       </p>
@@ -19,7 +19,7 @@
         <a class="btn btn-outline" routerLink="/servicios">Ver áreas de práctica</a>
       </div>
     </div>
-
+    <!--
     <aside class="hero-card">
       <span class="hero-card-label">Por qué confían en nosotros</span>
       <ul class="hero-stats">
@@ -30,6 +30,6 @@
       </ul>
       <a class="hero-card-link" routerLink="/nosotros">Conocer el despacho →</a>
     </aside>
-
+    -->
   </div>
 </section>

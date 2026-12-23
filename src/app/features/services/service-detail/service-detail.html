@@ -1,11 +1,11 @@
 <section class="detail-hero" *ngIf="service as svc">
   <div class="container">
 
-    <button type="button" class="back-link" (click)="goBack()">← Volver a servicios</button>
+    <button type="button" class="btn btn-primary" (click)="goBack()">← Volver a servicios</button>
 
     <lucide-icon class="detail-icon" [name]="svc.icon" [size]="34"
       color="currentColor"></lucide-icon>
-    <span class="detail-eyebrow"></span>
+    
     <h1>{{ svc.name }}</h1>
     <p class="detail-lead">{{ svc.longDesc }}</p>
 

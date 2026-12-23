@@ -4,12 +4,11 @@
     [attr.aria-label]="'Mapa de ubicación: ' + markerTitle">
 
     <!-- Sin clave de Google → embed gratuito de OpenStreetMap -->
-    <iframe *ngIf="useFallback"
-      class="map-embed"
-      [src]="osmEmbedUrl"
-      title="Mapa de ubicación del despacho"
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <iframe class="map-embed"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d498.7248614080199!2d-78.4877441473976!3d-0.1788081679031947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d59b885ff40bbd%3A0x835387f7476dd081!2sVitalis%20Center!5e0!3m2!1sen!2sec!4v1797900598879!5m2!1sen!2sec"
+    title="Ubicación de Benalcázar &amp; Ponce Abogados en Google Maps"
+    allowfullscreen loading="lazy"
+    referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
     <!-- Error al cargar Google Maps -->
     <div *ngIf="loadError" class="map-notice">

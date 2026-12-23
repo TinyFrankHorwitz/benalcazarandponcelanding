@@ -1,50 +1,42 @@
-/* Coolors Exported Palette - https://coolors.co/06070c-414249-f0d4b4-473e3b-171b25 */
+/* Coolors Exported Palette - https://coolors.co */
+
+/* =========================================================
+   1. PC / DESKTOP PALETTE (Exact Original Values)
+   ========================================================= */
 :root {
-    --black: #12141e;
-    --gunmetal: #a3a5b6;
-    --soft-apricot: rgb(255, 255, 255);
-    --deep-mocha: #473E3Bff;
-    --ink-black: #171B25ff;
-}
-/* CSS HEX */
-:root {
-    --black: #12141e;
-    --gunmetal: #a3a5b6;
-    --soft-apricot: #ffffff;
-    --deep-mocha: #473E3Bff;
-    --ink-black: #171B25ff;
+  color-scheme: only dark;
+  --black: #12141e;
+  --gunmetal: #a3a5b6;
+  --soft-apricot: #ffffff;
+  --deep-mocha: #473E3Bff;
+  --ink-black: #171B25ff;
+    --greenish: #1E3238f3;
 }
 //--soft-apricot: #F0D4B4ff;
 
-/* CSS HSL */
-:root {
-    --black: hsla(230, 25%, 9%, 1);
-    --gunmetal: hsla(234, 12%, 68%,1);
-    --soft-apricot: hsl(0, 0%, 100%);
-    --deep-mocha: hsla(15, 9%, 25%, 1);
-    --ink-black: hsla(223, 23%, 12%, 1);
+/* =========================================================
+   2. MOBILE / ANDROID OLED OVERRIDE (Dialed Back / Darker)
+   Subtle ~2-3% lightness lift from PC so darks stay deep
+   without crushing together on OLED
+   ========================================================= */
+@media (max-width: 768px) and (hover: none) and (pointer: coarse) {
+  :root {
+    --black: #10141a;        /* Darker midpoint between #12141e and #1c1f2e */
+    --ink-black: #1c212e;    /* Darker midpoint between #171b25 and #222836 */
+    --deep-mocha: #4e4441;   /* Subtle lift from #473e3b */
+    --gunmetal: #9fa1b2;     /* Closer to original #a3a5b6 */
+    --soft-apricot: #f7f8fa; /* Crisp near-white without harsh OLED glare */
+    --greenish: #1e3834f3;      /* Subtle lift from #1e3238 */
+  }
 }
 
-/* SCSS HEX */
+/* SCSS Variables (Default / Desktop values for SCSS functions) */
 $black: #12141e;
 $gunmetal: #a3a5b6;
 $soft-apricot: #ffffff;
 $deep-mocha: #473E3Bff;
 $ink-black: #171B25ff;
-
-/* SCSS HSL */
-$black: hsla(230, 25%, 9%, 1);
-$gunmetal: hsla(234, 12%, 68%,1);
-$soft-apricot: rgb(255, 255, 255);
-$deep-mocha: hsla(15, 9%, 25%, 1);
-$ink-black: hsla(223, 23%, 12%, 1);
-
-/* SCSS RGB */
-$black: rgba(18, 20, 30, 1);
-$gunmetal: rgba(163, 165, 182, 1);
-$soft-apricot: rgb(255, 255, 255);
-$deep-mocha: rgba(71, 62, 59, 1);
-$ink-black: rgba(23, 27, 37, 1);
+$greenish: #1E3238f3;
 
 /* SCSS Gradient */
 $gradient-top: linear-gradient(0deg, #06070Cff, #414249ff, #F0D4B4ff, #473E3Bff, #171B25ff);

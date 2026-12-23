@@ -8,9 +8,9 @@ export const FIRM: FirmInfo = {
   monogram: 'Benalcázar & Ponce Abogados',
   tagline: 'Firma de Abogados',
   since: 0,
-  address: 'Ignacio San Maria e330 y Núñez de Vela, edificio Metropoli Mezanine 2 — SECTOR LA CAROLINA',
-  phone: '022923232',
-  whatsapp: '+593987162011',
+  address: 'Ignacio San Maria e330 y Núñez de Vela, edificio Metropoli Mezanine 2 — Sector La Carolina',
+  phone: '02-292-3232',
+  whatsapp: '+593 987-162-011',
   email: '',
   hours: 'Lun a Vie · 07:00 – 18:00',
   // Mapa de contacto: aquí se define el punto exacto del marcador
@@ -79,7 +79,7 @@ export const VALUES: FirmValue[] = [
   },
   {
     title: 'Cercanía',
-    desc: 'Un abogado responsable de su caso, accesible y con respuestas en menos de 24 horas hábiles.',
+    desc: 'Un abogado responsable de su caso.',
   },
   {
     title: 'Excelencia',

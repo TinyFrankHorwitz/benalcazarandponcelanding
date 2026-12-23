@@ -36,8 +36,8 @@
     <div class="footer-col">
       <h4>Contacto</h4>
       <div class="footer-contact">
-        <a [href]="'tel:' + firm.phone.replace(/\s/g, '')">{{ firm.phone }}</a>
-        <a [href]="'https://wa.me/' + firm.whatsapp" target="_blank" rel="noopener">
+        <a [href]="'tel:' + formatPhoneHref(firm.phone)">{{ firm.phone }}</a>
+        <a [href]="'tel:' + formatPhoneHref(firm.whatsapp)" target="_blank" rel="noopener">
           {{ firm.whatsapp }}
         </a>
         @if(firm.email && firm.email.length > 0) {

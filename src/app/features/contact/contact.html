@@ -25,7 +25,8 @@
         </li>
         <li>
           <span class="info-label">Teléfono</span>
-          <a [href]="'tel:' + firm.phone.replace(/\s/g, '')">{{ firm.phone }}</a>
+          <a [href]="'tel:' + formatPhoneHref(firm.phone)">{{ firm.phone }}</a>
+          <a [href]="'tel:' + formatPhoneHref(firm.whatsapp)">{{ firm.whatsapp }}</a>
         </li>
         <li>
           <span class="info-label">Correo</span>

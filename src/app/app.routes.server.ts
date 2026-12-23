@@ -12,11 +12,13 @@ export const serverRoutes: ServerRoute[] = [
       }));
     }
   },
+  /*
   {
     path: 'blog/:slug',
     renderMode: RenderMode.Prerender,
     getPrerenderParams: async () => BLOG_ENTRIES.map(entry => ({ slug: entry.slug })),
   },
+  */
   {
     path: '**',
     renderMode: RenderMode.Prerender,

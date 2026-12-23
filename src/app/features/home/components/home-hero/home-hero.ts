@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component,Input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { FIRM, STATS } from '../../../../shared/data/firm.data';
@@ -14,4 +14,5 @@ import { CountUp } from '../../../../shared/directives/count-up';
 export class HomeHero {
   firm = FIRM;
   stats = STATS;
+  @Input() image = '';
 }
